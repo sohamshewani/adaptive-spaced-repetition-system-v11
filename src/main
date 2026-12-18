@@ -1,0 +1,13 @@
+#include <iostream>
+#include "include/algorithm.h"
+
+int main() {
+    // Example usage of the algorithm
+    std::vector<int> sequence = {1, 2, 3, 4, 5};
+    std::vector<int> result = generate_sequence(sequence);
+    for (int num : result) {
+        std::cout << num << ' ';
+    }
+    std::cout << std::endl;
+    return 0;
+}
